@@ -137,3 +137,50 @@ body{
 .search--box i:hover{
   transform: scale(1.1);
 }
+
+.cyber{
+  width: 400px;
+
+}
+
+.container-one{
+  display: flex;
+  gap: 20%;
+}
+
+.card-one{
+
+  border: 1px solid lightslategrey;
+  box-shadow: 10px 10px 5px #888888;
+  width: 402px;
+
+}
+
+.heading-two{
+  text-align: center;
+  border: 1px solid grey;
+  color: white;
+  background-color: #888888;
+}
+
+.image-four{
+  width: 100%;
+  
+}
+
+.card-two{
+  border: 1px solid lightslategrey;
+  box-shadow: 10px 10px 5px #888888;
+  width: 100%;
+  
+  
+}
+
+
+.heading-three{
+    text-align: center;
+  border: 1px solid grey;
+  color: white;
+  background-color: #888888;
+}
+
